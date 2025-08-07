@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tetris</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="sidebar left">
+        <div class="panel">
+          <h2>Hold</h2>
+          <canvas id="hold-canvas" width="120" height="120"></canvas>
+          <div class="hint">Press C / Shift</div>
+        </div>
+        <div class="panel">
+          <h2>Next</h2>
+          <canvas id="next-canvas" width="120" height="360"></canvas>
+        </div>
+      </div>
+
+      <div class="main">
+        <h1>Tetris</h1>
+        <canvas id="game-canvas" width="300" height="600"></canvas>
+        <div id="overlay" class="overlay hidden">
+          <div class="overlay-content">
+            <div id="overlay-title">Paused</div>
+            <div id="overlay-subtitle">Press P to resume</div>
+          </div>
+        </div>
+        <div id="start-overlay" class="overlay">
+          <div class="overlay-content">
+            <div class="overlay-title">Press Enter to Start</div>
+            <div class="overlay-subtitle small">
+              Arrows: Move • Up/X: Rotate CW • Z: Rotate CCW • Space: Hard Drop • Down: Soft Drop • C/Shift: Hold • P: Pause
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="sidebar right">
+        <div class="panel stats">
+          <div class="stat"><span class="label">Score</span><span id="score">0</span></div>
+          <div class="stat"><span class="label">Lines</span><span id="lines">0</span></div>
+          <div class="stat"><span class="label">Level</span><span id="level">1</span></div>
+        </div>
+        <div class="panel controls">
+          <h2>Controls</h2>
+          <ul>
+            <li>Left/Right: Move</li>
+            <li>Down: Soft Drop</li>
+            <li>Space: Hard Drop</li>
+            <li>Up / X: Rotate CW</li>
+            <li>Z: Rotate CCW</li>
+            <li>C / Shift: Hold</li>
+            <li>P: Pause</li>
+            <li>Enter: Restart</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
